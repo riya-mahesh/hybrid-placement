@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+runs/
+jobs/
+logs/
+data_cache/
+*.pt

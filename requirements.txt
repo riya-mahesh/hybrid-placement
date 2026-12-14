@@ -1,0 +1,7 @@
+torch>=2.3
+transformers==4.57.*     # l2/hybrid_hf.py is written against this attention API
+peft>=0.13
+accelerate>=0.33
+datasets>=2.20
+lm_eval>=0.4.5
+matplotlib
